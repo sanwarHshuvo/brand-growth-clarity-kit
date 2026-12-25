@@ -2,7 +2,9 @@
 
 A practical way for a business owner to decide who the business is for, why customers should choose it, and what to do first.
 
-**Status:** version 1.0, December 2026. Ready to use. All sample data is made up.
+**Status:** version 1.1, December 2026. Ready to use. All sample data is made up.
+
+**[Download the Excel workbook](https://github.com/sanwarHshuvo/brand-growth-clarity-kit/raw/main/brand-growth-clarity-workbook.xlsx)**. It also opens in Google Sheets.
 
 ## The problem
 
@@ -12,6 +14,7 @@ Many businesses pay for a new logo, a new website or more ads before three basic
 
 | File | Use it to |
 | --- | --- |
+| [Excel workbook](https://github.com/sanwarHshuvo/brand-growth-clarity-kit/raw/main/brand-growth-clarity-workbook.xlsx) | Answer the questions and score ideas in one place, with drop-down lists and automatic scores |
 | [Clarity questions](worksheets/clarity-questions.csv) | Answer 24 questions on direction, customer, position, offer, proof and growth |
 | [Priority scorecard](templates/priority-scorecard.csv) | Compare ideas and choose what to do first |
 | [Strategy brief template](templates/strategy-brief-template.md) | Put the decisions on one or two pages that a team can follow |
@@ -22,7 +25,7 @@ Many businesses pay for a new logo, a new website or more ads before three basic
 
 ## How to use it
 
-1. Click **Code**, then **Download ZIP**, and open the questions in Excel or Google Sheets.
+1. Download the [Excel workbook](https://github.com/sanwarHshuvo/brand-growth-clarity-kit/raw/main/brand-growth-clarity-workbook.xlsx). For all files, click **Code**, then **Download ZIP**.
 2. Answer each question with evidence: sales records, customer conversations or competitor pages. Mark it Clear, Partly clear or Unclear.
 3. Talk to at least five customers before you write the positioning statement. Ask why they chose you and what they nearly chose instead.
 4. List every idea that competes for time or money, then score it.
@@ -47,7 +50,7 @@ Once the direction is clear, check the numbers and the local presence with the [
 
 ## License and contact
 
-Free to use and adapt with credit under [CC BY 4.0](LICENSE).
+Free to use and adapt with credit under [CC BY 4.0](LICENSE). Suggested credit: "Brand and Growth Clarity Kit" by Sanwar H Shuvo, https://github.com/sanwarHshuvo.
 
 By **Sanwar H Shuvo**, Business Development, Brand Strategy & Growth Expert.
 [Website](https://www.sanwarhshuvo.com/) · [LinkedIn](https://www.linkedin.com/in/sanwarhshuvo/)
