@@ -1,0 +1,8 @@
+ID,Idea,Goal it supports,Impact (1 to 5),Confidence (1 to 5),Effort (1 to 5),Score (impact x confidence / effort),Evidence,Decision
+P01,Ask the 6 regular offices and 4 past ones why they order or stopped,Regular office orders,4,5,1,20,DEMO: contact list already exists,Do first
+P02,Create one office catering page with menu and prices,Regular office orders,5,4,2,10,DEMO: offices ask for prices by message,Do second
+P03,Rewrite the homepage around one promise,Regular office orders,4,4,2,8,DEMO: 4 of 5 testers could not explain the offer,Do third
+P04,Send a monthly reorder reminder to offices,Regular office orders,4,3,2,6,DEMO: repeat orders have no routine,Next quarter
+P05,Open a second kitchen,More capacity,5,2,5,2,DEMO: weekday capacity is still free,Not now
+P06,Run paid ads to the current homepage,More enquiries,3,2,3,2,DEMO: the page does not explain the offer,Not now
+P07,Design a new logo,Brand look,1,3,3,1,DEMO: no customer mentioned the logo,Not now
