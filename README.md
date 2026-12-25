@@ -1,0 +1,53 @@
+# Brand and Growth Clarity Kit
+
+A practical way for a business owner to decide who the business is for, why customers should choose it, and what to do first.
+
+**Status:** version 1.0, December 2026. Ready to use. All sample data is made up.
+
+## The problem
+
+Many businesses pay for a new logo, a new website or more ads before three basic answers are clear: who the best customer is, why that customer should choose them, and which work matters most now. The work then pulls in different directions.
+
+## What this kit gives you
+
+| File | Use it to |
+| --- | --- |
+| [Clarity questions](worksheets/clarity-questions.csv) | Answer 24 questions on direction, customer, position, offer, proof and growth |
+| [Priority scorecard](templates/priority-scorecard.csv) | Compare ideas and choose what to do first |
+| [Strategy brief template](templates/strategy-brief-template.md) | Put the decisions on one or two pages that a team can follow |
+| [Demo strategy brief](sample/demo-strategy-brief.md) | See what the finished work looks like |
+| [Demo scorecard](sample/demo-priority-scorecard.csv) | See how ideas are scored |
+
+**Short on time?** Read the [demo strategy brief](sample/demo-strategy-brief.md) first. It takes about three minutes.
+
+## How to use it
+
+1. Click **Code**, then **Download ZIP**, and open the questions in Excel or Google Sheets.
+2. Answer each question with evidence: sales records, customer conversations or competitor pages. Mark it Clear, Partly clear or Unclear.
+3. Talk to at least five customers before you write the positioning statement. Ask why they chose you and what they nearly chose instead.
+4. List every idea that competes for time or money, then score it.
+5. Choose no more than three priorities for the next 90 days. Write down what you will not do.
+6. Put the decisions in the strategy brief and give each priority an owner, a date and a measure.
+7. Review the brief every 30 days. Change it when the evidence changes.
+
+## How the score works
+
+Score = impact x confidence / effort, each from 1 to 5. This is a widely used way to compare ideas, not a method I invented. The score supports a decision. It does not make the decision for you.
+
+## Limits
+
+- The kit organises thinking. It does not promise growth or replace market research.
+- Five customer conversations show patterns, not statistics.
+- It is not financial or legal advice.
+- Keep customer names and contact details out of the worksheets.
+
+## Related
+
+Once the direction is clear, check the numbers and the local presence with the [GA4 and GTM Tracking Audit Kit](https://github.com/sanwarHshuvo/ga4-gtm-tracking-audit-kit) and the [Local SEO Audit Kit](https://github.com/sanwarHshuvo/local-seo-audit-kit).
+
+## License and contact
+
+Free to use and adapt with credit under [CC BY 4.0](LICENSE).
+
+By **Sanwar H Shuvo**, Business Development, Brand Strategy & Growth Expert.
+[Website](https://www.sanwarhshuvo.com/) · [LinkedIn](https://www.linkedin.com/in/sanwarhshuvo/)
