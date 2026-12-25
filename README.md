@@ -2,7 +2,7 @@
 
 A practical way for a business owner to decide who the business is for, why customers should choose it, and what to do first.
 
-**Status:** version 1.1, December 2026. Ready to use. All sample data is made up.
+**Status:** version 1.1, December 2026. Ready to use. The worked examples use a fictional business.
 
 **[Download the Excel workbook](https://github.com/sanwarHshuvo/brand-growth-clarity-kit/raw/main/brand-growth-clarity-workbook.xlsx)**. It also opens in Google Sheets.
 
@@ -35,13 +35,13 @@ Many businesses pay for a new logo, a new website or more ads before three basic
 
 ## How the score works
 
-Score = impact x confidence / effort, each from 1 to 5. This is a widely used way to compare ideas, not a method I invented. The score supports a decision. It does not make the decision for you.
+Score = impact x confidence / effort, each from 1 to 5. It applies an established prioritisation model to brand and growth decisions. The score ranks the options, and the owner makes the final call.
 
-## Limits
+## Scope
 
-- The kit organises thinking. It does not promise growth or replace market research.
-- Five customer conversations show patterns, not statistics.
-- It is not financial or legal advice.
+- The kit settles direction, position and priorities. Use market research alongside it to size demand.
+- Five customer conversations reveal patterns. Use a survey when you need statistics.
+- Take financial and legal decisions with a qualified adviser.
 - Keep customer names and contact details out of the worksheets.
 
 ## Related
@@ -52,5 +52,5 @@ Once the direction is clear, check the numbers and the local presence with the [
 
 Free to use and adapt with credit under [CC BY 4.0](LICENSE). Suggested credit: "Brand and Growth Clarity Kit" by Sanwar H Shuvo, https://github.com/sanwarHshuvo.
 
-By **Sanwar H Shuvo**, Business Development, Brand Strategy & Growth Expert.
+Designed by **Sanwar H Shuvo**, Business Development, Brand Strategy & Growth Expert.
 [Website](https://www.sanwarhshuvo.com/) · [LinkedIn](https://www.linkedin.com/in/sanwarhshuvo/)
