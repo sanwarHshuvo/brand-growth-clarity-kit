@@ -2,7 +2,7 @@
 
 A practical way for a business owner to decide who the business is for, why customers should choose it, and what to do first.
 
-**Status:** version 1.1, December 2026. Ready to use. The worked examples use a fictional business.
+**Status:** version 1.2, December 2026. Ready to use. The worked examples use a fictional business.
 
 **[Download the Excel workbook](https://github.com/sanwarHshuvo/brand-growth-clarity-kit/raw/main/brand-growth-clarity-workbook.xlsx)**. It also opens in Google Sheets.
 
@@ -37,6 +37,21 @@ Many businesses pay for a new logo, a new website or more ads before three basic
 
 Score = impact x confidence / effort, each from 1 to 5. It applies an established prioritisation model to brand and growth decisions. The score ranks the options, and the owner makes the final call.
 
+## Use AI with this kit
+
+AI can question your answers before you commit time or money to them. The owner still makes the decision. Remove customer details, account IDs and passwords before you paste anything into an AI tool.
+
+```text
+You are helping me test a business strategy before I spend money on it.
+My answers to the 24 clarity questions and my scored list of ideas are below.
+1. Mark every answer that is an opinion with no evidence behind it.
+2. Find answers that contradict each other and quote both.
+3. Check my positioning sentence: could a competitor say the same? Explain why.
+4. Challenge my three highest scores. What would have to be true for each one?
+5. List the five customer questions that would settle the biggest doubts.
+6. Do not invent facts about my market or my customers.
+```
+
 ## Scope
 
 - The kit settles direction, position and priorities. Use market research alongside it to size demand.
@@ -47,6 +62,10 @@ Score = impact x confidence / effort, each from 1 to 5. It applies an establishe
 ## Related
 
 Once the direction is clear, check the numbers and the local presence with the [GA4 and GTM Tracking Audit Kit](https://github.com/sanwarHshuvo/ga4-gtm-tracking-audit-kit) and the [Local SEO Audit Kit](https://github.com/sanwarHshuvo/local-seo-audit-kit).
+
+## Want it done for you?
+
+[Send a project brief](https://www.sanwarhshuvo.com/contact-us/) with your website link, your 90-day goal and what stands in the way. The finished work is a strategy brief with an owner, a date and a measure for each priority.
 
 ## License and contact
 
