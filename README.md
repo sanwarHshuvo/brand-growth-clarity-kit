@@ -65,7 +65,7 @@ Once the direction is clear, check the numbers and the local presence with the [
 
 ## Want it done for you?
 
-[Send a project brief](https://www.sanwarhshuvo.com/contact-us/) with your website link, your 90-day goal and what stands in the way. The finished work is a strategy brief with an owner, a date and a measure for each priority.
+[Message me on LinkedIn](https://www.linkedin.com/in/sanwarhshuvo/) with your website link, your 90-day goal and what stands in the way. The finished work is a strategy brief with an owner, a date and a measure for each priority.
 
 ## License and contact
 
